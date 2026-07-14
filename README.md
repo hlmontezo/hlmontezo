@@ -1,12 +1,8 @@
 # 👋 Hi, I'm Harvey Lane Montezo
 
-I bring over 5 years of experience as a Software Engineer and less than a year as an Executive Assistant, combining technical expertise with strong organizational and administrative support skills.  
+I bring over 5 years of experience as a Full Stack Developer and additional experience supporting executive and administrative operations, combining technical problem-solving with organized business support. In my development roles, I worked across the software development lifecycle, building and maintaining business applications, supporting application delivery, resolving production issues, and collaborating with teams and stakeholders to meet business requirements.
 
-In my technical roles, I've supported projects end-to-end—from planning to deployment and post-launch support—while working closely with teams, clients, and users to ensure solutions meet both business and operational needs. This background has strengthened my problem-solving abilities, attention to detail, and adaptability in fast-paced environments.  
-
-On the administrative side, I’m experienced in email & calendar management, data entry, dashboard updates, research, lead tracking, and documentation, using tools like Microsoft 365, Google Workspace, and various CRM systems to keep workflows efficient and organized.  
-
-What excites me is the opportunity to contribute across different areas, streamline processes, and support your goals. I’m self-motivated, reliable, and flexible—able to work independently or collaborate effectively with a team.
+My administrative experience includes email and calendar management, data entry, dashboard updates, research, lead tracking, and documentation using Microsoft 365, Google Workspace, and CRM platforms. With a technical background in full stack development, I can quickly understand systems, organize information, improve workflows, and provide reliable support for both technical and operational teams.
 
 ---
 
@@ -20,10 +16,10 @@ What excites me is the opportunity to contribute across different areas, streaml
 
 ### ⚙️ Platforms & Tools
 - **Version Control & DevOps:** GitHub, Azure DevOps, Ngrok
-- **Project Management:** Jira, ClickUp, Ora PM
+- **Project Management:** Jira, ClickUp, Ora PM, GitHub Projects
 - **Collaboration:** Slack, Chanty
 - **Development Tools:** Visual Studio, Eclipse, Postman, pgAdmin
-- **Systems & Platforms:** Debian VM
+- **Systems & Platforms:** Debian VM, Docker
 - **Productivity Suites:** Microsoft 365, Google Workspace
 - **Enterprise Systems:** ServiceNow
 
